@@ -1,0 +1,5 @@
+Oli Motul 5100;150000.0;10
+Ban Michelin Pilot;450000.0;5
+Kampas Rem Daytona;60000.0;20
+Busi NGK Iridium;120000.0;15
+Rantai SSS;250000.0;8
